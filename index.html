@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Análisis Numérico</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+    <nav class="sidebar">
+        <h2>Análisis Numérico</h2>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="biseccion.html">Bisección</a></li>
+            <li><a href="lagrange.html">Lagrange</a></li>
+            <li><a href="heun.html">Heun</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <h1>Bienvenido a la aplicación de Análisis Numérico</h1>
+        <p>En esta aplicación puedes resolver problemas prácticos aplicando distintos métodos numéricos. Selecciona un método del menú lateral para comenzar.</p>
+
+        <section class="metodos">
+            <h2>Problemas prácticos para cada método</h2>
+
+            <div class="tarjeta">
+                <h3>Método de Bisección</h3>
+                <p><strong>Problema real:</strong> Encontrar la raíz de la ecuación que describe el equilibrio de fuerzas en una viga: <code>f(x) = x³ - 20x - 1</code>. Determina el punto donde la fuerza neta es cero en el intervalo [1,5].</p>
+                <p>Luego puedes resolverlo en la página de <a href="biseccion.html">Bisección</a>.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Interpolación de Lagrange</h3>
+                <p><strong>Problema práctico:</strong> Estimar la temperatura a las 10:30 a.m. usando los datos medidos a las 10:00 (20°C), 11:00 (23°C) y 12:00 (26°C). Representa los puntos con un polinomio interpolante.</p>
+                <p>Luego puedes resolverlo en la página de <a href="lagrange.html">Lagrange</a>.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Método de Heun (Euler Mejorado)</h3>
+                <p><strong>Problema aplicado:</strong> Resolver la ecuación diferencial de crecimiento poblacional: <code>dy/dt = y - t² + 1</code> con condición inicial <code>y(0)=0.5</code>, paso <code>h=0.2</code>, hasta <code>t=2</code>.</p>
+                <p>Luego puedes resolverlo en la página de <a href="heun.html">Heun</a>.</p>
+            </div>
+        </section>
+    </main>
+</div>
+</body>
+</html>

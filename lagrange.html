@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lagrange</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container">
+    <nav class="sidebar">
+        <h2>Análisis Numérico</h2>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="biseccion.html">Bisección</a></li>
+            <li><a href="lagrange.html">Lagrange</a></li>
+            <li><a href="heun.html">Heun</a></li>
+        </ul>
+    </nav>
+    <main class="main-content">
+        <h2>Interpolación de Lagrange</h2>
+        <form id="form-l">
+            <textarea id="datos-l" placeholder="x1,y1; x2,y2; x3,y3 ..."></textarea>
+            <input type="number" id="x-l" placeholder="Valor a estimar" step="any" required>
+            <button type="submit">Calcular</button>
+        </form>
+        <div id="loading-l" class="loading">Calculando...</div>
+        <div id="resultado-l"></div>
+        <canvas id="chart-l"></canvas>
+    </main>
+</div>
+<script src="l.js"></script>
+</body>
+</html>

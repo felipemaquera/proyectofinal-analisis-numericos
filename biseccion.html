@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bisección</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container">
+    <nav class="sidebar">
+        <h2>Análisis Numérico</h2>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="biseccion.html">Bisección</a></li>
+            <li><a href="lagrange.html">Lagrange</a></li>
+            <li><a href="heun.html">Heun</a></li>
+        </ul>
+    </nav>
+    <main class="main-content">
+        <h2>Método de Bisección</h2>
+        <form id="form-b">
+            <input type="text" id="fx-b" placeholder="f(x) Ej: x**3-20*x-1" required>
+            <input type="number" id="a-b" placeholder="a" required step="any">
+            <input type="number" id="b-b" placeholder="b" required step="any">
+            <input type="number" id="tol-b" placeholder="Tolerancia e.g. 0.0001" required step="any" min="0">
+            <button type="submit">Calcular</button>
+        </form>
+        <div id="loading-b" class="loading">Calculando...</div>
+        <div id="resultado-b"></div>
+        <canvas id="chart-b"></canvas>
+    </main>
+</div>
+<script src="b.js"></script>
+</body>
+</html>

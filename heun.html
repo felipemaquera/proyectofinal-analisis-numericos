@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heun</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container">
+    <nav class="sidebar">
+        <h2>Análisis Numérico</h2>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="biseccion.html">Bisección</a></li>
+            <li><a href="lagrange.html">Lagrange</a></li>
+            <li><a href="heun.html">Heun</a></li>
+        </ul>
+    </nav>
+    <main class="main-content">
+        <h2>Método de Heun (Euler Mejorado)</h2>
+        <form id="form-h">
+            <input type="text" id="fx-h" placeholder="f(t,y) Ej: y - t**2 + 1" required>
+            <input type="number" id="t0-h" placeholder="t0" required step="any">
+            <input type="number" id="y0-h" placeholder="y0" required step="any">
+            <input type="number" id="h-h" placeholder="Paso h" required step="any">
+            <input type="number" id="tf-h" placeholder="t final" required step="any">
+            <button type="submit">Calcular</button>
+        </form>
+        <div id="loading-h" class="loading">Calculando...</div>
+        <div id="resultado-h"></div>
+        <canvas id="chart-h"></canvas>
+    </main>
+</div>
+<script src="h.js"></script>
+</body>
+</html>
